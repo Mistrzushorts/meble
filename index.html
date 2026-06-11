@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MÖBEL Studio — meble premium na wymiar. Projektujemy i tworzymy wnętrza, które inspirują. Drewno, metal, naturalny kamień. Darmowy projekt 3D.">
+    <meta name="keywords" content="meble na wymiar, meble premium, meble drewniane, meble nowoczesne, projektowanie wnętrz, meble do salonu, kuchnie na wymiar">
+    <meta name="author" content="MÖBEL Studio">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="MÖBEL Studio — Meble Premium Na Wymiar">
+    <meta property="og:description" content="Tworzymy meble, które zmieniają przestrzenie w domy. Naturalnie. Na wymiar. Bez kompromisów.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1200&q=80">
+
+    <title>MÖBEL Studio — Meble Premium Na Wymiar | Projektowanie Wnętrz</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===================== NAVIGATION ===================== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-accent">M</span>ÖBEL
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#kolekcje">Kolekcje</a></li>
+                <li><a href="#filozofia">Filozofia</a></li>
+                <li><a href="#proces">Proces</a></li>
+                <li><a href="#opinie">Opinie</a></li>
+                <li><a href="#kontakt" class="nav-cta">Darmowa Wycena</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu nawigacyjne" aria-controls="navLinks" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <header class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1920&q=80" alt="Eleganckie wnętrze z meblami premium" loading="eager" fetchpriority="high">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content reveal">
+            <p class="hero-tag">Rzemiosło · Design · Pasja</p>
+            <h1>Meble, które opowiadają <em>Twoją</em> historię</h1>
+            <p class="hero-subtitle">Projektujemy i tworzymy meble premium na wymiar — z naturalnego drewna, metalu i kamienia. Każdy mebel to unikalna odpowiedź na Twoje potrzeby i styl życia.</p>
+            <div class="hero-actions">
+                <a href="#kontakt" class="btn btn-primary btn-glow">
+                    <span>Zamów Darmowy Projekt 3D</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#kolekcje" class="btn btn-outline">Zobacz Kolekcje</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="850">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Zrealizowanych projektów</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="12">0</span>
+                    <span class="stat-label">Lat doświadczenia</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="98">0</span><span class="stat-suffix">%</span>
+                    <span class="stat-label">Zadowolonych klientów</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Przewiń w dół</span>
+            <div class="scroll-indicator"></div>
+        </div>
+    </header>
+
+    <!-- ===================== TRUST BAR ===================== -->
+    <section class="trust-bar">
+        <div class="container">
+            <div class="trust-items">
+                <div class="trust-item reveal">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    <span>5 lat gwarancji</span>
+                </div>
+                <div class="trust-item reveal">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <span>Produkcja w Polsce</span>
+                </div>
+                <div class="trust-item reveal">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                    <span>Naturalne materiały</span>
+                </div>
+                <div class="trust-item reveal">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                    <span>Darmowa dostawa</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== KOLEKCJE (COLLECTIONS) ===================== -->
+    <section class="collections" id="kolekcje">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-tag">Nasze kolekcje</p>
+                <h2>Odkryj meble stworzone z <em>pasją</em></h2>
+                <p class="section-desc">Każda kolekcja to spójna wizja wnętrza — od skandynawskiej prostoty po industrialną odwagę. Wybierz styl, który rezonuje z Tobą.</p>
+            </div>
+
+            <div class="collection-grid">
+                <!-- Card 1 -->
+                <article class="collection-card reveal" id="collection-salon">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80" alt="Nowoczesna sofa w eleganckim salonie" loading="lazy">
+                        <div class="card-badge">Bestseller</div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Kolekcja Salon</h3>
+                        <p>Sofy, fotele i stoliki kawowe, które zapraszają do odpoczynku. Miękkie tkaniny, drewniane detale, ponadczasowe formy.</p>
+                        <a href="#kontakt" class="card-link">
+                            Skonfiguruj swój mebel
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="collection-card reveal" id="collection-kuchnia">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80" alt="Kuchnia na wymiar z drewnianymi frontami" loading="lazy">
+                        <div class="card-badge">Nowość</div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Kuchnie na wymiar</h3>
+                        <p>Funkcjonalność spotyka piękno. Projektujemy kuchnie, w których gotowanie staje się przyjemnością — od planowania po montaż.</p>
+                        <a href="#kontakt" class="card-link">
+                            Zaprojektuj swoją kuchnię
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="collection-card reveal" id="collection-sypialnia">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=800&q=80" alt="Elegancka sypialnia z łóżkiem tapicerowanym" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h3>Sypialnia Marzeń</h3>
+                        <p>Łóżka tapicerowane, szafy z systemem organizacji i stoliki nocne. Stwórz sypialnię, w której każda noc jest regeneracją.</p>
+                        <a href="#kontakt" class="card-link">
+                            Dobierz meble do sypialni
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="collection-card reveal" id="collection-biuro">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=800&q=80" alt="Minimalistyczne biurko z drewna dębowego" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h3>Home Office</h3>
+                        <p>Biurka, regały i organizery, które podnoszą produktywność. Ergonomia i estetyka w jednym — bo praca z domu zasługuje na dobry design.</p>
+                        <a href="#kontakt" class="card-link">
+                            Zaprojektuj swoje biuro
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="section-cta reveal">
+                <a href="#kontakt" class="btn btn-primary btn-glow">
+                    <span>Zamów Bezpłatną Konsultację</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FILOZOFIA (WHY US) ===================== -->
+    <section class="philosophy" id="filozofia">
+        <div class="container">
+            <div class="philosophy-grid">
+                <div class="philosophy-image reveal">
+                    <img src="https://images.unsplash.com/photo-1581783898377-1c85bf937427?w=900&q=80" alt="Rzemieślnik przy pracy z drewnem dębowym" loading="lazy">
+                    <div class="philosophy-image-accent"></div>
+                </div>
+                <div class="philosophy-content reveal">
+                    <p class="section-tag">Dlaczego MÖBEL?</p>
+                    <h2>Nie sprzedajemy mebli. <em>Tworzymy domy.</em></h2>
+                    <p class="philosophy-lead">Wierzymy, że każdy mebel powinien być jak dobrze skrojony garnitur — idealnie dopasowany do swojego właściciela. Dlatego każdy projekt zaczynamy od rozmowy o Twoim życiu, nie od katalogu.</p>
+
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                            </div>
+                            <div>
+                                <h4>Naturalne materiały premium</h4>
+                                <p>Dąb, orzech, jesion — selekcjonujemy drewno ręcznie. Żadnych płyt laminowanych, żadnych skrótów.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                            </div>
+                            <div>
+                                <h4>Projekt 3D gratis</h4>
+                                <p>Zanim cokolwiek wyprodukujemy, zobaczysz fotorealistyczną wizualizację swoich mebli w Twoim wnętrzu.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                            </div>
+                            <div>
+                                <h4>Realizacja w 4-6 tygodni</h4>
+                                <p>Szybka produkcja bez kompromisów na jakości. Montaż w Twoim domu w uzgodnionym terminie.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            </div>
+                            <div>
+                                <h4>Gwarancja 5 lat</h4>
+                                <p>Każdy mebel objęty jest 5-letnią gwarancją. Bo jakość, w którą wierzymy, nie potrzebuje zastrzeżeń.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#kontakt" class="btn btn-primary btn-glow">
+                        <span>Porozmawiajmy o Twoim wnętrzu</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SHOWCASE (Full-width image break) ===================== -->
+    <section class="showcase">
+        <div class="showcase-bg">
+            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1920&q=80" alt="Przestronne wnętrze z meblami MÖBEL" loading="lazy">
+            <div class="showcase-overlay"></div>
+        </div>
+        <div class="showcase-content reveal">
+            <h2>„Dom to nie adres. To uczucie."</h2>
+            <p>Pozwól, byśmy pomogli Ci stworzyć przestrzeń, do której zawsze chcesz wracać.</p>
+            <a href="#kontakt" class="btn btn-primary btn-glow">
+                <span>Rozpocznij swój projekt</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===================== PROCES (HOW IT WORKS) ===================== -->
+    <section class="process" id="proces">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-tag">Jak to działa?</p>
+                <h2>Od pomysłu do gotowego mebla w <em>4 krokach</em></h2>
+                <p class="section-desc">Prosty proces, pełna kontrola. Ty decydujesz o każdym detalu — my zamieniamy Twoje wizje w rzeczywistość.</p>
+            </div>
+
+            <div class="process-timeline">
+                <div class="process-step reveal" id="step-1">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Bezpłatna konsultacja</h3>
+                        <p>Spotykamy się (lub rozmawiamy online), by zrozumieć Twoje potrzeby, styl życia i budżet. Zero zobowiązań.</p>
+                    </div>
+                </div>
+                <div class="process-step reveal" id="step-2">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Projekt 3D i materiały</h3>
+                        <p>Przygotowujemy fotorealistyczną wizualizację 3D. Dobieramy materiały — możesz je zobaczyć i dotknąć w naszym showroomie.</p>
+                    </div>
+                </div>
+                <div class="process-step reveal" id="step-3">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Produkcja rzemieślnicza</h3>
+                        <p>Twoje meble powstają w naszym warsztacie w Polsce. Każdy element jest ręcznie wykańczany z dbałością o detal.</p>
+                    </div>
+                </div>
+                <div class="process-step reveal" id="step-4">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Dostawa i montaż</h3>
+                        <p>Dostarczamy meble pod wskazany adres i montujemy na miejscu. Ty tylko cieszysz się nowym wnętrzem.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-cta reveal">
+                <a href="#kontakt" class="btn btn-primary btn-glow">
+                    <span>Zacznij od bezpłatnej konsultacji</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== OPINIE (TESTIMONIALS) ===================== -->
+    <section class="testimonials" id="opinie">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-tag">Opinie klientów</p>
+                <h2>Zaufali nam. <em>Posłuchaj ich historii.</em></h2>
+                <p class="section-desc">Ponad 850 zrealizowanych projektów i 98% zadowolonych klientów. Oto, co mówią ludzie, którzy wybrali MÖBEL.</p>
+            </div>
+
+            <div class="testimonial-grid">
+                <!-- Testimonial 1 -->
+                <article class="testimonial-card reveal" id="testimonial-1">
+                    <div class="testimonial-stars">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <blockquote>
+                        <p>„Szukałam kogoś, kto zaprojektuje kuchnię idealnie dopasowaną do naszego małego mieszkania. MÖBEL nie tylko to zrobili — stworzyli przestrzeń, o której nawet nie marzyłam. Każdy centymetr jest wykorzystany genialnie."</p>
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AW</div>
+                        <div>
+                            <cite>Anna Wiśniewska</cite>
+                            <span>Kuchnia na wymiar, Warszawa</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Testimonial 2 -->
+                <article class="testimonial-card reveal" id="testimonial-2">
+                    <div class="testimonial-stars">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <blockquote>
+                        <p>„Jako architekt wnętrz, współpracuję z wieloma producentami. MÖBEL wyróżnia się jakością wykonania i komunikacją. Wizualizacja 3D była tak dokładna, że klient nie wierzył, że to jeszcze projekt, a nie zdjęcie gotowego mebla."</p>
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MK</div>
+                        <div>
+                            <cite>Marcin Kowalczyk</cite>
+                            <span>Architekt wnętrz, Kraków</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Testimonial 3 -->
+                <article class="testimonial-card reveal" id="testimonial-3">
+                    <div class="testimonial-stars">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <blockquote>
+                        <p>„Zamówiłem komplet mebli do salonu i home office. Jakość drewna jest niesamowita — czujesz to pod palcami. A sam proces? Bezstresowy od A do Z. Wizualizacja, produkcja, montaż — wszystko na czas."</p>
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">PN</div>
+                        <div>
+                            <cite>Piotr Nowak</cite>
+                            <span>Salon + biuro, Gdańsk</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="section-cta reveal">
+                <a href="#kontakt" class="btn btn-primary btn-glow">
+                    <span>Dołącz do grona zadowolonych klientów</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== KONTAKT (CONTACT / CTA) ===================== -->
+    <section class="contact" id="kontakt">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <p class="section-tag">Zacznijmy razem</p>
+                    <h2>Twój wymarzony mebel jest <em>jedną rozmowę</em> stąd</h2>
+                    <p class="contact-lead">Wypełnij formularz, a nasz projektant odezwie się do Ciebie w ciągu 24 godzin z propozycją bezpłatnej konsultacji. Bez zobowiązań, bez presji — po prostu porozmawiajmy o Twojej wizji.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <span>+48 500 123 456</span>
+                        </div>
+                        <div class="contact-detail">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            <span>kontakt@mobel-studio.pl</span>
+                        </div>
+                        <div class="contact-detail">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>ul. Rzemieślnicza 42, 00-001 Warszawa</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form reveal" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Imię i nazwisko</label>
+                        <input type="text" id="name" name="name" placeholder="np. Jan Kowalski" required autocomplete="name">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="jan@email.com" required autocomplete="email">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefon</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+48 500 000 000" autocomplete="tel">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="project">Jaki mebel Cię interesuje?</label>
+                        <select id="project" name="project">
+                            <option value="">Wybierz kategorię...</option>
+                            <option value="kuchnia">Kuchnia na wymiar</option>
+                            <option value="salon">Meble do salonu</option>
+                            <option value="sypialnia">Sypialnia</option>
+                            <option value="biuro">Home office</option>
+                            <option value="lazienka">Łazienka</option>
+                            <option value="inne">Inne</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Opowiedz o swoim projekcie</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Opisz swoje potrzeby, wymiary pomieszczenia, preferowane materiały..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-glow btn-full" id="submitBtn">
+                        <span>Wyślij i otrzymaj darmową wycenę</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </button>
+                    <p class="form-note">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        Twoje dane są bezpieczne. Nie wysyłamy spamu.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#hero" class="nav-logo">
+                        <span class="logo-accent">M</span>ÖBEL
+                    </a>
+                    <p>Tworzymy meble premium na wymiar od 2014 roku. Naturalnie. Z pasją. Bez kompromisów.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Nawigacja</h4>
+                    <ul>
+                        <li><a href="#kolekcje">Kolekcje</a></li>
+                        <li><a href="#filozofia">O nas</a></li>
+                        <li><a href="#proces">Jak to działa</a></li>
+                        <li><a href="#opinie">Opinie</a></li>
+                        <li><a href="#kontakt">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Kolekcje</h4>
+                    <ul>
+                        <li><a href="#collection-salon">Salon</a></li>
+                        <li><a href="#collection-kuchnia">Kuchnia</a></li>
+                        <li><a href="#collection-sypialnia">Sypialnia</a></li>
+                        <li><a href="#collection-biuro">Home Office</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Informacje</h4>
+                    <ul>
+                        <li><a href="#">Polityka prywatności</a></li>
+                        <li><a href="#">Regulamin</a></li>
+                        <li><a href="#">Gwarancja</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 MÖBEL Studio. Wszelkie prawa zastrzeżone. | <a href="#">Polityka prywatności</a> | <a href="#">Regulamin</a> | <a href="#">Gwarancja</a> | <a href="#">FAQ</a> | <a href="#"></a>Mistrzu Shorts</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================== STICKY MOBILE CTA ===================== -->
+    <div class="sticky-cta" id="stickyCta">
+        <a href="#kontakt" class="btn btn-primary btn-glow btn-full">
+            <span>Zamów Darmową Wycenę</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+    </div>
+
+    <!-- Form Success Modal -->
+    <div class="modal-overlay" id="successModal" aria-hidden="true">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="successModalTitle" aria-describedby="successModalDesc">
+            <div class="modal-icon">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <h3 id="successModalTitle">Dziękujemy!</h3>
+            <p id="successModalDesc">Twoje zapytanie zostało wysłane. Nasz projektant skontaktuje się z Tobą w ciągu 24 godzin.</p>
+            <button class="btn btn-primary" id="closeModal" type="button">Zamknij</button>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
